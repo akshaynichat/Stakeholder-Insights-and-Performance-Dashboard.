@@ -92,6 +92,9 @@ The project uses a financial dataset containing stakeholder, insurer, premium, p
 
 Developed an interactive Tableau dashboard with business-focused charts, visualizations, and KPIs.
 
+## screenshot for dashboard 
+https://github.com/akshaynichat/Stakeholder-Insights-and-Performance-Dashboard./blob/main/image.png
+
 ### Key Visualizations
 
 1. **Insurer Performance Analysis:** Compare total value created by different insurers.
